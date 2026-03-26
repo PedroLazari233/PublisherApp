@@ -1,0 +1,11 @@
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\PublisherDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\PublisherDomain.AssemblyInfoInputs.cache
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\PublisherDomain.AssemblyInfo.cs
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\PublisherDomain.csproj.CoreCompileInputs.cache
+C:\projs\PublisherApp\PublisherDomain\bin\Debug\net8.0\PublisherDomain.deps.json
+C:\projs\PublisherApp\PublisherDomain\bin\Debug\net8.0\PublisherDomain.dll
+C:\projs\PublisherApp\PublisherDomain\bin\Debug\net8.0\PublisherDomain.pdb
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\PublisherDomain.dll
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\refint\PublisherDomain.dll
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\PublisherDomain.pdb
+C:\projs\PublisherApp\PublisherDomain\obj\Debug\net8.0\ref\PublisherDomain.dll

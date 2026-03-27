@@ -65,3 +65,4 @@ C:\projs\PublisherApp\PublisherApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\Syst
 C:\projs\PublisherApp\PublisherApp\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\projs\PublisherApp\PublisherApp\bin\Debug\net8.0\PublisherData.dll
 C:\projs\PublisherApp\PublisherApp\bin\Debug\net8.0\PublisherData.pdb
+C:\projs\PublisherApp\PublisherApp\obj\Debug\net8.0\PublisherConsole.sourcelink.json
